@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# Database and Vector Store
+*.db
+*.sqlite
+*.sql
+vector_store/
+embeddings/
+
+# Models
+models/
+*.bin
+*.pkl
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
